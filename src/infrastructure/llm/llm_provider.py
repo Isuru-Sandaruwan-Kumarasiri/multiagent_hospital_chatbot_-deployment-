@@ -21,6 +21,7 @@ from infrastructure.config import (
     FAST_CHAT_MODEL,
     FAST_CHAT_PROVIDER,
     OPENROUTER_BASE_URL,
+    LLM_MAX_TOKENS,
     get_api_key,
 )
 
@@ -91,4 +92,5 @@ def get_chat_llm(temperature: float = 0, **kwargs: Any) -> ChatOpenAI:
     Model: gemini-2.0-flash via OpenRouter.
     High quality, generous context window, natural tone.
     """
+    kwargs.setdefault("max_tokens", LLM_MAX_TOKENS)
     return _build_llm(CHAT_MODEL, CHAT_PROVIDER, temperature=temperature, **kwargs)

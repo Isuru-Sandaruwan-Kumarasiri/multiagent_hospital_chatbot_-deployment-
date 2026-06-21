@@ -37,7 +37,7 @@ services:
       interval: 30s
       timeout: 5s
       retries: 3
-      start_period: 90s           # lifespan warmup needs time on cold start
+      start_period: 300s          # lifespan warmup needs time on cold start
     restart: unless-stopped
 
   web:

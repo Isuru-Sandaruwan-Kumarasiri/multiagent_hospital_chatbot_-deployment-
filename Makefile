@@ -57,7 +57,7 @@ help:
 
 install:
 	@echo "📦 Installing dependencies..."
-	pip install -r requirements.txt
+	.venv/Scripts/python -m pip install -r requirements.txt
 	@echo "✅ Installation complete!"
 
 # ============================================================================
