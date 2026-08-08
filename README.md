@@ -1,4 +1,4 @@
-# MCP Integration Pipelines (Nawaloka Hospital AI)
+# MCP Integration Pipelines 
 
 > **LangGraph multi-agent system with MCP-backed tools, 4-tier memory, CRM integration, RAG knowledge base, and real-time web search**
 
